@@ -1,0 +1,14 @@
+﻿  Animaton.cpp
+C:\Users\ignac\source\repos\rts\rts\Animation.h(3,10): error C1083: Nie można otworzyć pliku dołącz: 'raylib.h': No such file or directory
+  (kompilowanie pliku źródłowego „Animaton.cpp”)
+  
+  astar.cpp
+C:\Users\ignac\source\repos\rts\rts\astar.h(3,10): error C1083: Nie można otworzyć pliku dołącz: 'raylib.h': No such file or directory
+  (kompilowanie pliku źródłowego „astar.cpp”)
+  
+  rts.cpp
+C:\Users\ignac\source\repos\rts\rts\rts.cpp(1,10): error C1083: Nie można otworzyć pliku dołącz: 'raylib.h': No such file or directory
+  Unit.cpp
+C:\Users\ignac\source\repos\rts\rts\Unit.h(2,10): error C1083: Nie można otworzyć pliku dołącz: 'raylib.h': No such file or directory
+  (kompilowanie pliku źródłowego „Unit.cpp”)
+  

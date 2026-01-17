@@ -1,0 +1,8 @@
+﻿  rts.cpp
+C:\Users\ignac\source\repos\rts\rts\rts.cpp(28,15): warning C4244: "argument": konwersja z "time_t" do "unsigned int", możliwa utrata danych
+C:\Users\ignac\source\repos\rts\rts\rts.cpp(166,38): warning C4838: konwersja z „int” do „float” wymaga konwersji zawężającej
+C:\Users\ignac\source\repos\rts\rts\rts.cpp(166,38): warning C4244: "inicjowanie": konwersja z "int" do "float", możliwa utrata danych
+C:\Users\ignac\source\repos\rts\rts\rts.cpp(166,52): warning C4838: konwersja z „int” do „float” wymaga konwersji zawężającej
+C:\Users\ignac\source\repos\rts\rts\rts.cpp(166,52): warning C4244: "inicjowanie": konwersja z "int" do "float", możliwa utrata danych
+LINK : warning LNK4098: domyślna biblioteka "MSVCRT" powoduje konflikt z innymi bibliotekami; użyj opcji /NODEFAULTLIB:biblioteka
+  rts.vcxproj -> C:\Users\ignac\source\repos\rts\x64\Debug\rts.exe
